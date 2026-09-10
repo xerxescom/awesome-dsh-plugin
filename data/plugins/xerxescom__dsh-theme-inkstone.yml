@@ -1,0 +1,6 @@
+url: https://github.com/xerxescom/dsh-theme-inkstone
+name: xerxescom/dsh-theme-inkstone
+category: theme
+description:
+  en: "Stone-ink and jade colour theme for the DSH web client, applied as one reversible token override layer over the built-in light and dark palettes and generated from the installed design tokens by OKLCH lightness-preserving remapping, with WCAG contrast checked on the final resolved colours."
+  zh: "砚石与青玉配色的 DSH Web 客户端主题：在内置明暗调色板之上叠加一层可回收的 token 覆盖，色板由已安装的设计 token 经 OKLCH 保亮度重映射生成，并对最终解析出的颜色做 WCAG 对比度校验。"
